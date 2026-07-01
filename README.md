@@ -44,6 +44,26 @@ AI-powered social media analytics tools via the [Model Context Protocol (MCP)](h
 - "What's trending in AI marketing this week?"
 - "Research the best hashtags for real estate content on Instagram"
 
+### Optional X/Twitter source context
+
+For X/Twitter work, an assistant can collect a reviewed source packet before it
+asks this MCP server to analyze a profile, trend, hashtag set, or campaign. A
+read-only source tool such as
+[TweetClaw](https://github.com/Xquik-dev/tweetclaw) can provide current
+X/Twitter evidence for the analytics prompt without changing how this server
+scores engagement, detects trends, or researches hashtags.
+
+Keep the handoff narrow:
+
+- Use source packets as context for analysis, not as a replacement for this
+  server's tools.
+- Cite the source packet when a recommendation depends on specific X/Twitter
+  posts, replies, or account data.
+- Do not transfer API keys, cookies, sessions, admin secrets, or access tokens
+  between tools.
+- Ask the user to review recommendations before publishing, scheduling, or
+  changing any account.
+
 ## Self-Hosting
 
 ```bash
