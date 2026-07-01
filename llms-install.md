@@ -27,6 +27,15 @@ This is a hosted MCP server — no local installation needed.
 - `hashtag_research` — Hashtag analysis with reach, engagement, and niche classification
 - `engagement_analytics` — Engagement scoring with benchmarks and trend detection
 
+## Optional X/Twitter Source Context
+
+Before running X/Twitter analysis, you may use a reviewed source packet from a
+read-only tool such as
+[TweetClaw](https://github.com/Xquik-dev/tweetclaw). Treat it as grounding
+material for the analysis prompt. Do not pass API keys, cookies, sessions, admin
+secrets, or access tokens between tools, and do not treat source context as
+approval to publish or schedule content.
+
 ## Requirements
 
 - Any MCP-compatible client (Claude Desktop, Cursor, Cline, Windsurf, etc.)
